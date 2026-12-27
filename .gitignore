@@ -1,0 +1,6 @@
+/.packwiz-cache/
+.lock
+*.zip
+*.mrpack
+.DS_Store
+Thumbs.db

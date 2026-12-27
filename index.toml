@@ -1,0 +1,45 @@
+hash-format = "sha256"
+
+[[files]]
+file = "kubejs/client_scripts/00_tooltips.js"
+hash = "a737b9e964383f73a0b03a1ea38895e56fffb43d15310f2b0c40290f1f7471ac"
+
+[[files]]
+file = "kubejs/server_scripts/00_tags.js"
+hash = "4ed9c2311d748e58027e40df2a6b8a50bed2e7bed83a32863cf9e2b0b3569b61"
+
+[[files]]
+file = "kubejs/server_scripts/ad_astra.js"
+hash = "ec329d4f36496878117a4ae9055eb3ef1659e584902c0ffbaeffe97c5ed2eef4"
+
+[[files]]
+file = "kubejs/server_scripts/ae2_qio.js"
+hash = "ea954e93af4684597fd3079d2ca16d35ea4007c0b764d2d626f9a683fa904f47"
+
+[[files]]
+file = "kubejs/server_scripts/core_mod.js"
+hash = "7d7f6d90d3e7e22df153f2665c2a1a44b385c4688a75592daa78b19e985ba78a"
+
+[[files]]
+file = "kubejs/server_scripts/draconic.js"
+hash = "fb1da1217d45801edd313e890cb089a2f2709f5e88d92e47c663a822ccee4d08"
+
+[[files]]
+file = "kubejs/server_scripts/extended_crafting.js"
+hash = "01b3aac092825835716b1bbe480d82c8df6d1650b73f43e18ccb10f22ca12f1f"
+
+[[files]]
+file = "kubejs/server_scripts/flux_networks.js"
+hash = "cad37fd088359331e5f1996567bfac343ea2333ffdb98fa7f5134d45a6d4fe6a"
+
+[[files]]
+file = "kubejs/server_scripts/hnn_extra_hnn.js"
+hash = "f752cc544bd54d5201e71e46f35d55c875e404c00d763bb24ec1bd3e054ba035"
+
+[[files]]
+file = "kubejs/server_scripts/mekanism.js"
+hash = "23f86d2fc70a5b54aedaf4bfee3fd9f2e2ee5818272e2348942b8dadc9ef347a"
+
+[[files]]
+file = "kubejs/startup_scripts/00_init.js"
+hash = "1a111261bb12f55cda2ce7629d27dd43c852eac6c1d0d49dd24370a2a8a4eabd"
