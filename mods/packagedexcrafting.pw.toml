@@ -1,0 +1,13 @@
+name = "PackagedExCrafting"
+filename = "PackagedExCrafting-1.21.1-4.0.0.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qO33ACjS/versions/7Foyrsn8/PackagedExCrafting-1.21.1-4.0.0.12.jar"
+hash-format = "sha512"
+hash = "b77e080c5febb17f3d8d9e21ce8d39957d9d1915d6a71e2f3602e5e31fb9e45248f2f93ad1a7b246bea813b8dd6da4c7e02be4443375911ad14243e1fa7a7af6"
+
+[update]
+[update.modrinth]
+mod-id = "qO33ACjS"
+version = "7Foyrsn8"
