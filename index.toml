@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/almostunified/placeholders.json"
+hash = "fac98269dd640ba022451068c5fb0f9b1b3f82063f8cf0f689ea6e1d013e1efc"
+
+[[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "cc69048fa76bb05e9acb9860e986007c0f02abad3582932a8829348a9fe19885"
+
+[[files]]
 file = "kubejs/assets/hostilenetworks/lang/en_us.json"
 hash = "75acfa6cb521d2b86236ecd448cb14b58154a1e1d14bd7a56f7a0c0129cfaf53"
 
