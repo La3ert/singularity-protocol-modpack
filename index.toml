@@ -1,8 +1,20 @@
 hash-format = "sha256"
 
 [[files]]
+file = "kubejs/assets/hostilenetworks/lang/en_us.json"
+hash = "75acfa6cb521d2b86236ecd448cb14b58154a1e1d14bd7a56f7a0c0129cfaf53"
+
+[[files]]
+file = "kubejs/assets/hostilenetworks/lang/ru_ru.json"
+hash = "51ad50a45c3fc16ed59e398e65206aaa651f4b560179d2a439d11a92365d8712"
+
+[[files]]
 file = "kubejs/client_scripts/00_tooltips.js"
 hash = "a737b9e964383f73a0b03a1ea38895e56fffb43d15310f2b0c40290f1f7471ac"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/draconic_guardian.json"
+hash = "f21d1984a905d133e40ca5e83ab436c91c1ef59851e496fb4afce262fc06d0e4"
 
 [[files]]
 file = "kubejs/server_scripts/00_tags.js"
@@ -34,7 +46,7 @@ hash = "cad37fd088359331e5f1996567bfac343ea2333ffdb98fa7f5134d45a6d4fe6a"
 
 [[files]]
 file = "kubejs/server_scripts/hnn_extra_hnn.js"
-hash = "f752cc544bd54d5201e71e46f35d55c875e404c00d763bb24ec1bd3e054ba035"
+hash = "5983adff04f67141778ce77c9c9d7c5fd07f6f54c17029ba92bd732621feb612"
 
 [[files]]
 file = "kubejs/server_scripts/mekanism.js"
